@@ -1,0 +1,3 @@
+# LogFX Wiki
+
+Welcome!
