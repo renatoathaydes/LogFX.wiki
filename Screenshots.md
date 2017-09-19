@@ -1,0 +1,7 @@
+# Screenshots
+
+## Windows
+
+## Mac
+
+## Linux
