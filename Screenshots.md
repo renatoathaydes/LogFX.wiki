@@ -1,5 +1,17 @@
 # Screenshots
 
+## LogFX version 1.0
+
+## Linux
+
+[[https://github.com/renatoathaydes/LogFX/blob/master/docs/images/screenshots/logfx-1.0rc2-linux.png|alt=default-windows-theme-lofx-1.0-RC2]]
+
+## Windows
+
+[[https://github.com/renatoathaydes/LogFX/blob/master/docs/images/screenshots/logfx1.0-rc3-windows-.png|alt=default-windows-theme-lofx-1.0-RC3]]
+
+## Older LogFX versions
+
 ## Mac
 
 ### Default theme
