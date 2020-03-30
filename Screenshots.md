@@ -6,6 +6,10 @@
 
 [[https://github.com/renatoathaydes/LogFX/raw/next/docs/images/screenshots/logfx-1.0rc2-linux.png|alt=default-linux-theme-logfx-1.0-RC2]]
 
+## Mac
+
+[[https://raw.githubusercontent.com/renatoathaydes/LogFX/next/docs/images/screenshots/logfx-1.0-rc3-mac.png|alt=default-mac-theme-logfx-1.0-RC3]]
+
 ## Windows
 
 [[https://github.com/renatoathaydes/LogFX/raw/next/docs/images/screenshots/logfx1.0-rc3-windows-.png|alt=default-windows-theme-logfx-1.0-RC3]]
